@@ -1,6 +1,6 @@
  
 <p align="center">
-  <img src="assets/branding/logo.png" alt="X Theft Auto XTAVI logo" width="620" />
+  <img src="assets/branding/logo1.webp" alt="X Theft Auto XTAVI logo" width="620" />
 </p>
 
 <h1 align="center">X Theft Auto (XTAVI)</h1>
